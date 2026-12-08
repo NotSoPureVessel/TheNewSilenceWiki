@@ -48,7 +48,7 @@ title: The Church of Life
 
 [Home](https://notsopurevessel.github.io/TheNewSilenceWiki) > [Factions](https://notsopurevessel.github.io/TheNewSilenceWiki/FACTIONS) > [The Church of Life](https://notsopurevessel.github.io/TheNewSilenceWiki/factions/church-of-life)
 
-## The Church of Life
+## Elven Council
 
 Formerly Headquartered in Dewhelm, capital of Faefall and home of the Elves. The Elven Council's chamber sits at the very peak of Dewhelm's dome, and is entirely inaccessible to anyone outside its appointed members. 
 
